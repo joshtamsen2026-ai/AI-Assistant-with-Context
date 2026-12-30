@@ -1,0 +1,53 @@
+# Look and feel for ai_assistant.py. The app also runs without this file.
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+paddingTop = "1rem"
+
+[theme.light]
+primaryColor = "#0B7371"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4F3"
+textColor = "#14282B"
+linkColor = "#0B6E6C"
+borderColor = "#D3DFDD"
+codeBackgroundColor = "#F1F6F5"
+chartCategoricalColors = ["#0B7371", "#2F6FDE", "#D9622B", "#8E44AD", "#B7860B", "#C62F4B"]
+
+[theme.light.sidebar]
+primaryColor = "#2FA39C"
+backgroundColor = "#0D2F33"
+secondaryBackgroundColor = "#174147"
+textColor = "#E8F3F1"
+linkColor = "#8ADAD2"
+borderColor = "#2C5A60"
+codeBackgroundColor = "#174147"
+codeTextColor = "#E8F3F1"
+
+[theme.dark]
+primaryColor = "#128A85"
+backgroundColor = "#0F1B1E"
+secondaryBackgroundColor = "#1A2A2E"
+textColor = "#E4EFED"
+linkColor = "#7FD6CD"
+borderColor = "#2B4147"
+codeBackgroundColor = "#152428"
+chartCategoricalColors = ["#3DB8B0", "#6FA0F2", "#F0894F", "#BE82D6", "#DDB13C", "#EC6A82"]
+
+[theme.dark.sidebar]
+primaryColor = "#2FA39C"
+backgroundColor = "#0A2428"
+secondaryBackgroundColor = "#14363B"
+textColor = "#E8F3F1"
+linkColor = "#8ADAD2"
+borderColor = "#264E54"
+codeBackgroundColor = "#14363B"
+codeTextColor = "#E8F3F1"

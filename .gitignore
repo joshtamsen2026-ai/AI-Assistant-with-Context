@@ -1,0 +1,7 @@
+# Private or local files that must never be published
+.streamlit/secrets.toml
+*.db
+*.db-journal
+__pycache__/
+.venv/
+.vscode/
