@@ -1,0 +1,5 @@
+# For checking the code. The app runs without these.
+-r requirements.txt
+mypy>=2.4
+pandas-stubs>=3.1
+ruff>=0.17
